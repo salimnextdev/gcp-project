@@ -8,12 +8,12 @@ set -e
 # ────────────────────────────────
 # 1. STUDENT CONFIGURATION SECTION (ONLY EDIT HERE)
 # ────────────────────────────────
-PROJECT_ID="<GCPprojectName>"          # Your GCP project ID
+PROJECT_ID="vprofile-project-491513"          # Your GCP project ID
 REGION="us-central1"                   # Region for all resources
 ZONE="${REGION}-a"                     # Zone (derived from region)
 
 APP_NAME="vprofile"                    # Application name
-DOMAIN="<YourDomainName>"              # Your real domain for SSL
+DOMAIN="salimnextdev.site"              # Your real domain for SSL
 SUBDOMAIN="vprogcp"                    # Final public URL: vprogcp.hkhinfotek.xyz
 
 MY_IP="0.0.0.0/0"                      # Auto-detect current public IP for bastion access

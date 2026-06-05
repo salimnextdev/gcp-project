@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-PROJECT_ID="vprofile-478802"
+PROJECT_ID="vprofile-project-491513"
 REGION="us-central1"
 ZONE="${REGION}-a"
 
